@@ -1,0 +1,6 @@
+# Track ONLY the widget test page — everything else in this workspace
+# (MAIN_SERVER_NEW, WIDGET_CHAT*, dumps) must never land in this repo.
+*
+!index.html
+!README.md
+!.gitignore
